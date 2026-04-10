@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TDB Notes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.7;
+        }
+        .header {
+            background: linear-gradient(135deg, #1F4287 0%, #5483D9 100%);
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+        .header img {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 6px 24px rgba(0,0,0,0.3);
+        }
+        .header h1 { font-size: 1.6em; font-weight: 800; }
+        .header p { font-size: 0.95em; opacity: 0.8; margin-top: 4px; }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 32px 20px 60px;
+        }
+        .meta {
+            text-align: center;
+            color: #86868b;
+            font-size: 0.85em;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 1.25em;
+            color: #1F4287;
+            margin: 32px 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e8e8ed;
+        }
+        h3 {
+            font-size: 1.05em;
+            margin: 20px 0 8px;
+        }
+        p { margin-bottom: 12px; }
+        ul {
+            margin: 8px 0 16px 24px;
+        }
+        li { margin-bottom: 6px; }
+        .highlight {
+            background: white;
+            border-left: 4px solid #1F4287;
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 16px 0;
+        }
+        .highlight strong { color: #1F4287; }
+        a { color: #1F4287; }
+        .back {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 12px 24px;
+            background: #1F4287;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back:hover { background: #5483D9; }
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #86868b;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="images/appicon.png" alt="TDB Notes">
+        <h1>Privacy Policy</h1>
+        <p>TDB Notes</p>
+    </div>
+
+    <div class="container">
+        <p class="meta">Last updated: April 10, 2026</p>
+
+        <div class="highlight">
+            <strong>Summary:</strong> TDB Notes stores all your data on your device and in your personal iCloud account. We do not collect, store, or have access to any of your recordings, transcripts, or personal data. Your API keys never leave your device except to communicate directly with the provider you selected.
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>TDB Notes ("the App") is developed by Thadubiz ("we", "us", "our"). This Privacy Policy explains how we handle information when you use our App. We are committed to protecting your privacy and ensuring transparency about our data practices.</p>
+
+        <h2>2. Data We Do NOT Collect</h2>
+        <p>We want to be clear about what we do <strong>not</strong> do:</p>
+        <ul>
+            <li>We do <strong>not</strong> collect any personal information</li>
+            <li>We do <strong>not</strong> access your audio recordings</li>
+            <li>We do <strong>not</strong> read your transcripts or analysis results</li>
+            <li>We do <strong>not</strong> store your API keys on our servers</li>
+            <li>We do <strong>not</strong> use analytics or tracking SDKs</li>
+            <li>We do <strong>not</strong> serve advertisements</li>
+            <li>We do <strong>not</strong> share any data with third parties</li>
+            <li>We have <strong>no servers</strong> &mdash; zero backend infrastructure</li>
+        </ul>
+
+        <h2>3. Data Storage</h2>
+        <h3>3.1 On-Device Storage</h3>
+        <p>All your data is stored locally on your device:</p>
+        <ul>
+            <li><strong>Audio recordings</strong> (.m4a files) are saved in the app's private Documents directory</li>
+            <li><strong>Transcripts and analysis results</strong> are stored as individual JSON files per note</li>
+            <li><strong>API keys</strong> are stored in the iOS Keychain, Apple's secure credential storage</li>
+            <li><strong>User preferences</strong> (language, selected providers, models) are stored in UserDefaults</li>
+            <li><strong>Custom prompts</strong> are stored in UserDefaults and optionally synced via iCloud Key-Value Store</li>
+        </ul>
+
+        <h3>3.2 iCloud Sync (Optional)</h3>
+        <p>If you enable iCloud Sync in Settings, your notes and recordings are synced between your devices via <strong>Apple's iCloud Documents</strong>. This data is stored in your personal iCloud account, managed by Apple, and protected by your Apple ID credentials. We have no access to your iCloud data.</p>
+        <p>You can disable iCloud Sync at any time in the App's Settings.</p>
+
+        <h2>4. Third-Party API Services</h2>
+        <p>TDB Notes uses a "Bring Your Own Key" (BYOK) model. You provide your own API keys to access third-party AI services. When you use these services, your audio or transcript data is sent <strong>directly from your device to the provider</strong> &mdash; it never passes through our servers (we have none).</p>
+
+        <h3>4.1 Transcription Providers</h3>
+        <ul>
+            <li><strong>Apple Speech Recognition</strong> &mdash; On-device processing. No data leaves your device. No API key required.</li>
+            <li><strong>OpenAI (Whisper)</strong> &mdash; Audio is sent to OpenAI's API for transcription. Subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>.</li>
+            <li><strong>Google Gemini</strong> &mdash; Audio is sent to Google's API for transcription. Subject to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+        </ul>
+
+        <h3>4.2 Analysis Providers</h3>
+        <ul>
+            <li><strong>Google Gemini</strong> &mdash; Transcript text is sent to Google's API. Subject to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+            <li><strong>OpenAI (ChatGPT)</strong> &mdash; Transcript text is sent to OpenAI's API. Subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>.</li>
+            <li><strong>Anthropic (Claude)</strong> &mdash; Transcript text is sent to Anthropic's API. Subject to <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic's Privacy Policy</a>.</li>
+        </ul>
+
+        <div class="highlight">
+            <strong>Important:</strong> We strongly recommend reviewing each provider's privacy policy before using their services. You control which providers receive your data by selecting them in the App's Settings. You can revoke your API key at any time from the provider's website.
+        </div>
+
+        <h2>5. Permissions</h2>
+        <p>The App requests the following device permissions:</p>
+        <ul>
+            <li><strong>Microphone</strong> &mdash; Required to record audio notes. Audio is stored only on your device (and iCloud if enabled).</li>
+            <li><strong>Speech Recognition</strong> &mdash; Required for Apple's on-device transcription. Processing happens entirely on your device.</li>
+        </ul>
+        <p>Both permissions can be revoked at any time in iOS Settings.</p>
+
+        <h2>6. In-App Purchases</h2>
+        <p>TDB Notes offers a one-time "Pro" upgrade. Purchases are processed entirely by Apple through the App Store. We do not collect any payment information. Purchase status is verified locally on your device via StoreKit.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>TDB Notes does not knowingly collect any information from children under 13. The App does not include any age-gated content or features. Since we collect no data at all, there is no risk of inadvertent collection of children's information.</p>
+
+        <h2>8. Data Deletion</h2>
+        <p>Since all data is stored on your device and your personal iCloud account:</p>
+        <ul>
+            <li>Delete individual notes within the App (swipe to delete)</li>
+            <li>Remove API keys in the App's Settings</li>
+            <li>Delete the App entirely to remove all local data</li>
+            <li>Manage iCloud data through iOS Settings &gt; Apple ID &gt; iCloud &gt; Manage Storage</li>
+        </ul>
+        <p>There is no data on our servers to delete because we have no servers.</p>
+
+        <h2>9. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by updating the "Last updated" date at the top of this page. We encourage you to review this page periodically.</p>
+
+        <h2>10. Contact Us</h2>
+        <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:support@thadubiz.com">support@thadubiz.com</a></p>
+
+        <a href="index.html" class="back">&larr; Back to Legal</a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Thadubiz. All rights reserved.
+    </div>
+</body>
+</html>
